@@ -1,0 +1,14 @@
+# Minecraft Parkour Video Builder - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Video processing library
+moviepy>=2.0.0
+
+# OpenAI client for TTS generation
+openai>=1.0.0
+
+# NumPy for audio analysis
+numpy>=1.24.0
+
+# Pillow for text measurement
+Pillow>=10.0.0
